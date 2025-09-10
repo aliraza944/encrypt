@@ -5,7 +5,7 @@
 ```bash
 git clone github.com/aliraza944/encrypt
 
-cd push-it
+cd encrypt
 
 go build
 
